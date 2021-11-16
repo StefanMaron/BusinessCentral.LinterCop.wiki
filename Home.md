@@ -1,0 +1,18 @@
+Welcome to the BusinessCentral.LinterCop wiki!
+
+Here is an overview over all the rules with details and explaination:
+
+
+- [LC0001 - FlowFields should not be editable.](LC0001)
+- [LC0002 - `Commit()` needs a comment to justify its existence](LC0002)
+- [LC0003 - Do not use an Object ID for properties or variable declarations](LC0003)
+- [LC0004 - `DrillDownPageId` and `LookupPageId` must be filled](LC0004)
+- [LC0005 - The casing of variable/method usage must align with the definition](LC0005)
+- [LC0006 - Fields with property `AutoIncrement` cannot be used in temporary table](LC0006)
+- [LC0007 - Every table needs to specify a value for the `DataPerCompany` property](LC0007)
+- [LC0008 - Filter operators should not be used in `SetRange`](LC0008)
+- [LC0009 - Show info message about code metrics for each function or trigger](LC0009)
+- [LC0010 - Show warning about code metrics for each function or trigger](LC0010)
+- [LC0011 - Every object needs to specify a value for the `Access` property](LC0011)
+- [LC0012 - Using hardcoded IDs in functions like `Codeunit.Run()` is not allowed](LC0012)
+- [LC0013 - `NotBlank = true` on single field PKs](LC0013)

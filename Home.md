@@ -18,3 +18,5 @@ Here is an overview over all the rules with details and explaination:
 - [LC0013 - `NotBlank = true` on single field PKs](LC0013)
 - [LC0014 - The Caption of permissionset objects should not exceed the maximum length.](LC0014)
 - [LC0015 - All application objects should be covered by at least one permission set in the extension.](LC0015)
+- [LC0016 - Check for missing Captions.](LC0016)
+- [LC0017 - Write to FlowFields should be explained by a comment.](LC0017)

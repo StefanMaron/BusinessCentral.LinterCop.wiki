@@ -3,6 +3,7 @@ Welcome to the BusinessCentral.LinterCop wiki!
 Here is an overview over all the rules with details and explaination:
 
 
+- [LC0000 - There was an error in an other Rule](LC0000)
 - [LC0001 - FlowFields should not be editable.](LC0001)
 - [LC0002 - `Commit()` needs a comment to justify its existence](LC0002)
 - [LC0003 - Do not use an Object ID for properties or variable declarations](LC0003)

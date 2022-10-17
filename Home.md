@@ -21,3 +21,7 @@ Here is an overview over all the rules with details and explaination:
 - [LC0015 - All application objects should be covered by at least one permission set in the extension.](LC0015)
 - [LC0016 - Check for missing Captions.](LC0016)
 - [LC0017 - Write to FlowFields should be explained by a comment.](LC0017)
+- [LC0018 - Events in internal codeunits are not accessible to extensions and should therefore be avoided.](LC0018)
+- [LC0019 - If Data Classification is set on the Table. Fields do not need the same classification.](LC0019)
+- [LC0020 - If Application Area is set on the TablePage. Controls do not need the same classification.](LC0020)
+- [LC0021 - Confirm() must be implemented through the Confirm Management codeunit from the System Application.](LC0021)

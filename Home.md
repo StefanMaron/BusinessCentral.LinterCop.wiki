@@ -25,3 +25,4 @@ Here is an overview over all the rules with details and explaination:
 - [LC0019 - If Data Classification is set on the Table. Fields do not need the same classification.](LC0019)
 - [LC0020 - If Application Area is set on the TablePage. Controls do not need the same classification.](LC0020)
 - [LC0021 - Confirm() must be implemented through the Confirm Management codeunit from the System Application.](LC0021)
+- [LC0022 - GlobalLanguage() must be implemented through the Translation Helper codeunit from the Base Application.](LC0022)

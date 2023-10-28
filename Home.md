@@ -27,4 +27,4 @@ Here is an overview over all the rules with details and explaination:
 - [LC0021 - `Confirm()` must be implemented through the `Confirm Management` codeunit.](LC0021)
 - [LC0022 - `GlobalLanguage()` must be implemented through the `Translation Helper` codeunit](LC0022)
 - [LC0023 - Always provide fieldsgroups `DropDown` and `Brick` on tables.](LC0023)
-- [LC0028 - Event subscriber arguments now use identifier syntax instead of string literals. Convert the argument literal to an identifier.](LC0028)
+- [LC0028 - Event subscriber arguments now use identifier syntax instead of string literals.](LC0028)

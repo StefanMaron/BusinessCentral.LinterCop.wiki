@@ -28,3 +28,4 @@ Here is an overview over all the rules with details and explaination:
 - [LC0022 - `GlobalLanguage()` must be implemented through the `Translation Helper` codeunit](LC0022)
 - [LC0023 - Always provide fieldsgroups `DropDown` and `Brick` on tables.](LC0023)
 - [LC0028 - Event subscriber arguments now use identifier syntax instead of string literals.](LC0028)
+- [LC0029 - Use CompareDateTime method in Type Helper codeunit for DateTime variable comparisons.](LC0029)

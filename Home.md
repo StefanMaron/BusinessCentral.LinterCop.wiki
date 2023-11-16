@@ -34,3 +34,4 @@ Here is an overview over all the rules with details and explaination:
 - [LC0028 - Event subscriber arguments now use identifier syntax instead of string literals.](LC0028)
 - [LC0029 - Use `CompareDateTime` method in `Type Helper` codeunit for DateTime variable comparisons.](LC0029)
 - [LC0030 - Set Access property to `Internal` for Install/Upgrade codeunits.](LC0030)
+- [LC0031 - Set the ReadIsolation property instead of the LockTable method.](LC0031)

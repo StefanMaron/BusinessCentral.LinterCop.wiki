@@ -30,7 +30,7 @@ Here is an overview over all the rules with details and explaination:
 - [LC0024 - Procedure declaration should not end with semicolon.](LC0024)
 - [LC0025 - Procedure must be either local or internal.](LC0025)
 - [LC0026 - ToolTip must end with a dot.](LC0026)
-- [LC0027 - `Page.Run()` and `Page.RunModal()` must be implemented through the `Page Management` codeunit.](LC0027)
+- [LC0027 - Utilize the `Page Management` codeunit for launching page](LC0027)
 - [LC0028 - Event subscriber arguments now use identifier syntax instead of string literals.](LC0028)
 - [LC0029 - Use `CompareDateTime` method in `Type Helper` codeunit for DateTime variable comparisons.](LC0029)
 - [LC0030 - Set Access property to `Internal` for Install/Upgrade codeunits.](LC0030)

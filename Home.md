@@ -34,6 +34,6 @@ Here is an overview over all the rules with details and explaination:
 - [LC0028 - Event subscriber arguments now use identifier syntax instead of string literals.](LC0028)
 - [LC0029 - Use `CompareDateTime` method in `Type Helper` codeunit for DateTime variable comparisons.](LC0029)
 - [LC0030 - Set Access property to `Internal` for Install/Upgrade codeunits.](LC0030)
-- [LC0031 - Set ReadIsolation property instead of LockTable method.](LC0031)
+- [LC0031 - Set `ReadIsolation` property instead of `LockTable()` method.](LC0031)
 - [LC0032 - Clear(All) does not affect or change values for global variables in single instance codeunits.](LC0032)
 - [LC0033 - The specified runtime version in app.json is falling behind.](LC0033)

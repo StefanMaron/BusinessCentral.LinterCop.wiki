@@ -38,3 +38,4 @@ Here is an overview over all the rules with details and explaination:
 - [LC0032 - Clear(All) does not affect or change values for global variables in single instance codeunits.](LC0032)
 - [LC0033 - The specified runtime version in app.json is falling behind.](LC0033)
 - [LC0034 - The property `Extensible` should be explicitly set for public objects.](LC0034)
+- [LC0035 - Explicitly set `AllowInCustomizations` for fields omitted on the page.](LC0035)

@@ -39,3 +39,6 @@ Here is an overview over all the rules with details and explaination:
 - [LC0033 - The specified runtime version in app.json is falling behind.](LC0033)
 - [LC0034 - The property `Extensible` should be explicitly set for public objects.](LC0034)
 - [LC0035 - Explicitly set `AllowInCustomizations` for fields omitted on pages.](LC0035)
+- [LC0036 - For fields specifically, the ToolTip must start with the verb "Specifies".](LC0036)
+- [LC0037 - Do not use line breaks in ToolTip.](LC0037)
+- [LC0038 - Try to not exceed 200 characters (including spaces).](LC0038)

@@ -45,3 +45,4 @@ Here is an overview over all the rules with details and explaination:
 - [LC0039 - The given argument has a different type from the one expected.](LC0039)
 - [LC0040 - Built-in methods must have parameters specified explicitly.](LC0040)
 - [LC0041 - Empty Captions should be `Locked`.](LC0041)
+- [LC0042 - Auto CalcFields should not be invoked on normal (non-flow/Blob) fields](LC0042)

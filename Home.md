@@ -43,3 +43,4 @@ Here is an overview over all the rules with details and explaination:
 - [LC0037 - Do not use line breaks in ToolTip.](LC0037)
 - [LC0038 - Try to not exceed 200 characters (including spaces).](LC0038)
 - [LC0039 - The given argument has a different type from the one expected.](LC0039)
+- [LC0040 - Built-in methods must have parameters specified explicitly.](LC0040)

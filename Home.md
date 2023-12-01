@@ -46,3 +46,4 @@ Here is an overview over all the rules with details and explaination:
 - [LC0040 - Built-in methods must have parameters specified explicitly.](LC0040)
 - [LC0041 - Empty Captions should be `Locked`.](LC0041)
 - [LC0042 - `AutoCalcFields` should only be used for FlowFields or Blob fields.](LC0042)
+- [LC0043 - Merge Insert/Modify/DeleteAllowed properties into a unified `Editable` property.](LC0043)

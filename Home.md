@@ -46,4 +46,4 @@ Here is an overview over all the rules with details and explaination:
 - [LC0040 - Explicitly set the `RunTrigger` parameter on build-in methods.](LC0040)
 - [LC0041 - Empty Captions should be `Locked`.](LC0041)
 - [LC0042 - `AutoCalcFields` should only be used for FlowFields or Blob fields.](LC0042)
-- [LC0043 - Merge Insert/Modify/DeleteAllowed properties into a unified `Editable` property.](LC0043)
+- [LC0043 - Use `SecretText` type to protect credentials and sensitive textual values from being revealed.](LC0043)

@@ -28,7 +28,7 @@ Here is an overview over all the rules with details and explaination:
 - [LC0022 - `GlobalLanguage()` must be implemented through the `Translation Helper` codeunit](LC0022)
 - [LC0023 - Always provide fieldsgroups `DropDown` and `Brick` on tables.](LC0023)
 - [LC0024 - Procedure declaration should not end with semicolon.](LC0024)
-- [LC0025 - Procedure must be either local or internal.](LC0025)
+- [LC0025 - Procedure must be either local, internal or define a documentation comment.](LC0025)
 - [LC0026 - ToolTip must end with a dot.](LC0026)
 - [LC0027 - Utilize the `Page Management` codeunit for launching page](LC0027)
 - [LC0028 - Event subscriber arguments now use identifier syntax instead of string literals.](LC0028)

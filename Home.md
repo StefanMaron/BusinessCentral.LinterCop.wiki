@@ -53,3 +53,4 @@ Here is an overview over all the rules with details and explaination:
 - [LC0047 - Locked `Label` must have a suffix Tok.](LC0047)
 - [LC0048 - Use Error with a `ErrorInfo` or `Label` variable to improve telemetry details.](LC0048)
 - [LC0049 - `SourceTable` property not defined on Page.](LC0049)
+- [LC0050 - `SetFilter` with unsupported operator in filter expression.](LC0050)

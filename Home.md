@@ -57,3 +57,4 @@ Here is an overview over all the rules with details and explaination:
 - [LC0051 - Do not assign a text to a target with smaller size.](LC0051)
 - [LC0052 - The internal method is declared but never used.](LC0052)
 - [LC0053 - The internal method is only used in the object in which it is declared. Consider making the procedure local.](LC0053)
+- [LC0055 - The suffix `Tok` is meant to be used when the value of the label matches the name.](LC0055)

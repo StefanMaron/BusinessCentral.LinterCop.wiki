@@ -60,3 +60,4 @@ Here is an overview over all the rules with details and explaination:
 - [LC0055 - The suffix `Tok` is meant to be used when the value of the label matches the name.](LC0055)
 - [LC0056 - Empty Enum values should not have a specified `Caption` property.](LC0056)
 - [LC0057 - Enum values must have non-empty a `Caption` to be selectable in the client.](LC0057)
+- [LC0058 - PageVariable.SetRecord(): You cannot use a temporary record for the Record parameter.](LC0058)

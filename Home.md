@@ -57,6 +57,7 @@ Here is an overview over all the rules with details and explaination:
 - [LC0051 - Do not assign a text to a target with smaller size.](LC0051)
 - [LC0052 - The internal method is declared but never used.](LC0052)
 - [LC0053 - The internal method is only used in the object in which it is declared. Consider making the procedure local.](LC0053)
+- [LC0054 - Interface name must start with the capital 'I' without any spaces following it.](LC0054)
 - [LC0055 - The suffix `Tok` is meant to be used when the value of the label matches the name.](LC0055)
 - [LC0056 - Empty Enum values should not have a specified `Caption` property.](LC0056)
 - [LC0057 - Enum values must have non-empty a `Caption` to be selectable in the client.](LC0057)

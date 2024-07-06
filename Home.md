@@ -63,3 +63,7 @@ Here is an overview over all the rules with details and explaination:
 - [LC0057 - Enum values must have non-empty a `Caption` to be selectable in the client.](LC0057)
 - [LC0058 - PageVariable.SetRecord(): You cannot use a temporary record for the Record parameter.](LC0058)
 - [LC0059 - Single quote escaping issue detected.](LC0059)
+- [LC0060 - The `ApplicationArea` property is not applicable to API pages.](LC0060)
+- [LC0061 - Pages of type API must have the `ODataKeyFields` property set to the SystemId field.](LC0061)
+- [LC0062 - Mandatory field is missing on API page.](LC0062)
+- [LC0063 - Consider naming field with a more descriptive name.](LC0063)

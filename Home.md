@@ -68,3 +68,4 @@ Here is an overview over all the rules with details and explaination:
 - [LC0062 - Mandatory field is missing on API page.](LC0062)
 - [LC0063 - Consider naming field with a more descriptive name.](LC0063)
 - [LC0064 - Use table field ToolTip instead of page field ToolTip.](LC0064)
+- [LC0065 - Event subscriber var keyword mismatch.](LC0065)

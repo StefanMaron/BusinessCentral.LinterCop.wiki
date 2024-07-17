@@ -70,3 +70,4 @@ Here is an overview over all the rules with details and explaination:
 - [LC0064 - Missing ToolTip property on table field.](LC0064)
 - [LC0065 - Event subscriber var keyword mismatch.](LC0065)
 - [LC0066 - Duplicate ToolTip between page and table field.](LC0066)
+- [LC0067 - Set `NotBlank` property to `false` when 'No. Series' TableRelation exists.](LC0067)

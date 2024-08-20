@@ -73,3 +73,4 @@ Here is an overview over all the rules with details and explaination:
 - [LC0067 - Set `NotBlank` property to `false` when 'No. Series' TableRelation exists.](LC0067)
 - [LC0068 - Informs the user that there are missing permission to access tabledata.](LC0068)
 - [LC0069 - Empty statements should be avoided.](LC0069)
+- [LC0070 - Zero index access on 1-based List objects.](LC0070)

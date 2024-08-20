@@ -72,3 +72,4 @@ Here is an overview over all the rules with details and explaination:
 - [LC0066 - Duplicate ToolTip between page and table field.](LC0066)
 - [LC0067 - Set `NotBlank` property to `false` when 'No. Series' TableRelation exists.](LC0067)
 - [LC0068 - Informs the user that there are missing permission to access tabledata.](LC0068)
+- [LC0069 - Empty statements should be avoided.](LC0069)

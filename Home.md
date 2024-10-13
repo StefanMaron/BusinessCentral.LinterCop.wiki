@@ -74,3 +74,4 @@ Here is an overview over all the rules with details and explaination:
 - [LC0068 - Informs the user that there are missing permission to access tabledata.](LC0068)
 - [LC0069 - Empty statements should be avoided.](LC0069)
 - [LC0070 - Zero index access on 1-based List objects.](LC0070)
+- [LC0071 - Incorrect `IsHandled` parameter assignment.](LC0071)

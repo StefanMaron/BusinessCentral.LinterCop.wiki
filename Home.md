@@ -75,3 +75,4 @@ Here is an overview over all the rules with details and explaination:
 - [LC0069 - Empty statements should be avoided.](LC0069)
 - [LC0070 - Zero index access on 1-based List objects.](LC0070)
 - [LC0071 - Incorrect `IsHandled` parameter assignment.](LC0071)
+- [LC0072 - The documentation comment must match the procedure syntax.](LC0072)

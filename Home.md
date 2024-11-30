@@ -77,4 +77,4 @@ Here is an overview over all the rules with details and explaination:
 - [LC0071 - Incorrect `IsHandled` parameter assignment.](LC0071)
 - [LC0072 - The documentation comment must match the procedure syntax.](LC0072)
 - [LC0073 - Handled parameters in event signatures should be passed by var.](LC0073)
-
+- [LC0074 - Set values for `FlowFilter` fields using filtering methods.](LC0074)

@@ -78,3 +78,8 @@ Here is an overview over all the rules with details and explaination:
 - [LC0072 - The documentation comment must match the procedure syntax.](LC0072)
 - [LC0073 - Handled parameters in event signatures should be passed by var.](LC0073)
 - [LC0074 - Set values for `FlowFilter` fields using filtering methods.](LC0074)
+- [LC0075 - Incorrect number or type of arguments in `.Get()` method on Record object.](LC0075)
+- [LC0076 - The field with table relation should have at least the same length as the referenced field.](LC0076)
+- [LC0077 - Methods should always be called with parenthesis.](LC0077)
+- [LC0078 - Temporary records should not trigger table triggers.](LC0078)
+- [LC0079 - Event publishers should not be public.](LC0079)

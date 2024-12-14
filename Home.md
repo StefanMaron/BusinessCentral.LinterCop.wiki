@@ -84,3 +84,5 @@ Here is an overview over all the rules with details and explaination:
 - [LC0078 - Temporary records should not trigger table triggers.](LC0078)
 - [LC0079 - Event publishers should not be public.](LC0079)
 - [LC0080 - Replace double quotes in JPath expressions with two single quotes.](LC0080)
+- [LC0081 - Use Rec.IsEmpty() for checking record existence.](LC0081)
+- [LC0082 - Use Rec.Find('-') with Rec.Next() for checking exactly one record.](LC0082)

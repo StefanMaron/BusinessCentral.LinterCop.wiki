@@ -89,4 +89,4 @@ Here is an overview over all the rules with details and explaination:
 - [LC0083 - Use new Date/Time/DateTime methods for extracting parts.](LC0083)
 - [LC0084 - Use return value for better error handling.](LC0084)
 - [LC0085 - Use the (CR)LFSeparator from the `Type Helper` codeunit.](LC0085)
-- [LC0086 - Use the new `PageStyle` datatype instead of page style string literals.](LC0085)
+- [LC0086 - Use the new `PageStyle` datatype instead of page style string literals.](LC0086)

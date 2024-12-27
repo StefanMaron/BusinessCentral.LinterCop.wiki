@@ -88,3 +88,4 @@ Here is an overview over all the rules with details and explaination:
 - [LC0082 - Use Rec.Find('-') with Rec.Next() for checking exactly one record.](LC0082)
 - [LC0083 - Use new Date/Time/DateTime methods for extracting parts.](LC0083)
 - [LC0084 - Use return value for better error handling.](LC0084)
+- [LC0085 - Use the (CR)LFSeparator from the `Type Helper` codeunit.](LC0085)

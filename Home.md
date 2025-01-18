@@ -90,4 +90,4 @@ Here is an overview over all the rules with details and explaination:
 - [LC0084 - Use return value for better error handling.](LC0084)
 - [LC0085 - Use the (CR)LFSeparator from the `Type Helper` codeunit.](LC0085)
 - [LC0086 - Use the new `PageStyle` datatype instead of page style string literals.](LC0086)
-- [LC0087 - Use `IsNullGuid()` to check for empty Guid values.](LC0087)
+- [LC0087 - Use `IsNullGuid()` to check for empty GUID values.](LC0087)

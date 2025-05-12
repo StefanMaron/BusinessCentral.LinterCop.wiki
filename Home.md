@@ -94,4 +94,4 @@ Here is an overview over all the rules with details and explaination:
 - [LC0088 - Option types should be avoided, use enum if applicable.](LC0088)
 - [LC0089 - Show Cognitive Complexity diagnostics for all methods.](LC0089)
 - [LC0090 - Show Cognitive Complexity diagnostics for methods above threshold.](LC0090)
-- [LC0091 - Translatable texts should be translated.](LC0090)
+- [LC0091 - Translatable texts should be translated.](LC0091)

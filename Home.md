@@ -96,3 +96,4 @@ Here is an overview over all the rules with details and explaination:
 - [LC0090 - Show Cognitive Complexity diagnostics for methods above threshold.](LC0090)
 - [LC0091 - Translatable texts should be translated.](LC0091)
 - [LC0092 - Names must match the allowed pattern and must not match the disallowed pattern.](LC0092)
+- [LC0093 - Global procedure in test codeunit requires test attribute.](LC0093)

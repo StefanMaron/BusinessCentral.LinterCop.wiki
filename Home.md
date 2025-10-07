@@ -95,3 +95,4 @@ Here is an overview over all the rules with details and explaination:
 - [LC0089 - Show Cognitive Complexity diagnostics for all methods.](LC0089)
 - [LC0090 - Show Cognitive Complexity diagnostics for methods above threshold.](LC0090)
 - [LC0091 - Translatable texts should be translated.](LC0091)
+- [LC0092 - Names must match the allowed pattern and must not match the disallowed pattern.](LC0092)
